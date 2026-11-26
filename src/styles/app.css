@@ -135,3 +135,21 @@ button, input, select { font: inherit; color: inherit; }
 .grid-3 { grid-template-columns: 2fr 1fr; }
 .section { margin-top: var(--space-5); }
 
+/* ---------- Stat tiles ---------- */
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-4); margin-bottom: var(--space-5); }
+.stat {
+  position: relative; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: var(--space-5); display: flex; flex-direction: column; gap: 6px;
+  box-shadow: var(--shadow-card);
+}
+.stat-label { display: flex; align-items: center; gap: 8px; color: var(--text-2); font-size: 13px; font-weight: 600; }
+.stat-label svg { color: var(--brass); }
+.stat-value { font: 520 38px/1.1 var(--display); letter-spacing: -0.01em; font-variant-numeric: lining-nums tabular-nums; margin-top: 4px; }
+.stat-value small { font: 400 15px var(--font); color: var(--text-3); margin-left: 4px; }
+.stat-foot { font-size: 12.5px; color: var(--text-3); }
+.stat.hero { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.stat.hero .stat-label, .stat.hero .stat-foot { color: color-mix(in srgb, var(--accent-ink) 75%, transparent); }
+.stat.hero .stat-label svg { color: var(--accent-ink); }
+.stat.hero .stat-value { font-size: 52px; }
+a.stat:hover { border-color: var(--border-strong); background: var(--surface-hover); }
+
