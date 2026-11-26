@@ -201,3 +201,22 @@ a.stat:hover { border-color: var(--border-strong); background: var(--surface-hov
 .toolbar .input, .toolbar .select { height: 34px; width: auto; }
 .toolbar .grow { flex: 1; min-width: 200px; }
 
+/* ---------- Risk meter ---------- */
+.risk { display: flex; align-items: center; gap: 10px; min-width: 110px; }
+.risk-track { flex: 1; height: 6px; border-radius: 3px; background: var(--surface-2); overflow: hidden; }
+.risk-fill { height: 100%; border-radius: 3px; }
+
+/* ---------- Dropzone ---------- */
+.dropzone {
+  border: 1.5px dashed var(--border-strong); border-radius: var(--radius-lg); background: var(--surface);
+  padding: var(--space-6); text-align: center; cursor: pointer; transition: border-color 0.15s, background 0.15s;
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+}
+.dropzone:hover, .dropzone.is-drag { border-color: var(--accent); background: var(--accent-soft); }
+.dropzone .icon-circle { width: 44px; height: 44px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; margin-bottom: 4px; }
+.dropzone b { font-size: 15px; }
+.dropzone.is-busy { cursor: progress; border-style: solid; }
+.progress-steps { display: flex; gap: 18px; font-size: 13px; color: var(--text-3); flex-wrap: wrap; justify-content: center; }
+.progress-steps .done { color: var(--good-text); }
+.progress-steps .now { color: var(--accent); font-weight: 600; }
+
