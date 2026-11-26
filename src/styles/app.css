@@ -241,3 +241,18 @@ a.stat:hover { border-color: var(--border-strong); background: var(--surface-hov
 .modal-actions { display: flex; justify-content: flex-end; gap: var(--space-2); margin-top: var(--space-5); }
 .overlay.modal-overlay { z-index: 50; }
 
+/* ---------- Toasts ---------- */
+.toasts { position: fixed; bottom: var(--space-5); right: var(--space-5); z-index: 60; display: flex; flex-direction: column; gap: 8px; }
+.toast { display: flex; gap: 10px; align-items: flex-start; min-width: 280px; max-width: 420px; padding: 12px 14px; border-radius: var(--radius-md); background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow-pop); font-size: 14px; animation: pop 0.18s var(--ease); }
+.toast.success svg { color: var(--good-text); }
+.toast.error svg { color: var(--critical-text); }
+
+/* ---------- Empty / loading ---------- */
+.empty { text-align: center; padding: var(--space-8) var(--space-5); display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.empty .icon-circle { width: 52px; height: 52px; border-radius: 50%; background: var(--surface-2); color: var(--text-3); display: grid; place-items: center; margin-bottom: 6px; }
+.empty h3 { font-size: 17px; }
+.empty p { color: var(--text-2); max-width: 420px; }
+.skeleton { background: linear-gradient(90deg, var(--surface-2), var(--surface-hover), var(--surface-2)); background-size: 200% 100%; animation: shimmer 1.2s infinite; border-radius: var(--radius-sm); }
+.spinner { width: 16px; height: 16px; border-radius: 50%; border: 2px solid currentColor; border-right-color: transparent; animation: spin 0.7s linear infinite; }
+.refetching { opacity: 0.55; transition: opacity 0.2s; }
+
