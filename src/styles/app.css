@@ -449,3 +449,8 @@ a.stat:hover { border-color: var(--border-strong); background: var(--surface-hov
   .key-chain div:nth-child(n) { margin-left: 0; }
 }
 
+/* ---------- Rounded table header corners inside cards ---------- */
+.card > .table-wrap:first-child thead th:first-child,
+.card > .table-wrap:first-child thead th:only-child { border-top-left-radius: var(--radius-lg); }
+.card > .table-wrap:first-child thead th:last-child { border-top-right-radius: var(--radius-lg); }
+.stat:not(.hero) { background-image: linear-gradient(135deg, var(--brass-soft), transparent 45%); }
