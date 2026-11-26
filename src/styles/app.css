@@ -220,3 +220,24 @@ a.stat:hover { border-color: var(--border-strong); background: var(--surface-hov
 .progress-steps .done { color: var(--good-text); }
 .progress-steps .now { color: var(--accent); font-weight: 600; }
 
+/* ---------- Drawer & modal ---------- */
+.overlay { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.45); z-index: 40; animation: fade 0.15s var(--ease); }
+.drawer {
+  position: fixed; top: 0; right: 0; bottom: 0; width: min(580px, 100vw); z-index: 41;
+  background: var(--surface); border-left: 1px solid var(--border); box-shadow: var(--shadow-pop);
+  display: flex; flex-direction: column; animation: slide-in 0.2s var(--ease);
+}
+.drawer-head { padding: var(--space-5); border-bottom: 1px solid var(--border); display: flex; gap: var(--space-4); align-items: flex-start; }
+.drawer-head h2 { font-size: 19px; word-break: break-word; }
+.drawer-body { padding: var(--space-5); overflow-y: auto; flex: 1; display: flex; flex-direction: column; gap: var(--space-6); }
+.drawer-section h3 { font-size: 13.5px; font-weight: 650; font-variant-caps: all-small-caps; letter-spacing: 0.09em; color: var(--brass); margin-bottom: var(--space-3); padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+.kv { display: grid; grid-template-columns: 130px 1fr; gap: 10px 16px; font-size: 14px; margin: 0; }
+.kv dt { color: var(--text-3); }
+.kv dd { margin: 0; word-break: break-all; }
+.list-row { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); padding: 10px 0; border-bottom: 1px solid var(--border); }
+.list-row:last-child { border-bottom: none; }
+.modal { position: fixed; z-index: 51; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(440px, calc(100vw - 32px)); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-pop); padding: var(--space-5); animation: pop 0.15s var(--ease); }
+.modal h2 { font-size: 18px; margin-bottom: 8px; }
+.modal-actions { display: flex; justify-content: flex-end; gap: var(--space-2); margin-top: var(--space-5); }
+.overlay.modal-overlay { z-index: 50; }
+
