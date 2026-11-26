@@ -287,3 +287,27 @@ a.stat:hover { border-color: var(--border-strong); background: var(--surface-hov
 .status-line .dot.waking { background: var(--warning); animation: pulse 1.2s infinite; }
 .status-line .dot.down { background: var(--critical); }
 
+/* ---------- Search ---------- */
+.search-box { position: relative; }
+.search-box > svg { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-3); pointer-events: none; }
+.search-filters { display: flex; gap: var(--space-3); flex-wrap: wrap; margin-top: var(--space-4); align-items: end; }
+.search-filters .field { min-width: 160px; }
+.intent { display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: var(--radius-md); background: var(--accent-soft); color: var(--text); font-size: 14px; margin: var(--space-5) 0 var(--space-4); }
+.intent svg { color: var(--accent); flex: none; }
+.results-meta { display: flex; justify-content: space-between; align-items: center; margin: var(--space-5) 0 var(--space-3); color: var(--text-2); font-size: 14px; }
+.result { display: grid; grid-template-columns: 1fr 150px; gap: var(--space-5); padding: var(--space-5); border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--surface); cursor: pointer; text-align: left; width: 100%; transition: border-color 0.15s, transform 0.15s; }
+.result + .result { margin-top: var(--space-3); }
+.result:hover { border-color: var(--accent); }
+.result h3 { font-size: 16px; margin-bottom: 6px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.result .reasons { display: flex; flex-direction: column; gap: 4px; margin-top: 10px; font-size: 13px; color: var(--text-2); }
+.result .reasons span { display: flex; gap: 6px; align-items: center; }
+.result .reasons svg { color: var(--accent); flex: none; }
+.relevance { display: flex; flex-direction: column; gap: 6px; justify-content: center; }
+.relevance b { font-size: 22px; font-weight: 650; }
+.relevance .risk-track { flex: none; height: 6px; width: 100%; }
+.suggestions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: 8px; }
+.how { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); margin-top: var(--space-6); }
+.how div { padding: var(--space-4); border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface); }
+.how b { display: block; font-size: 14px; margin-bottom: 4px; }
+.how span { font-size: 13px; color: var(--text-2); }
+
