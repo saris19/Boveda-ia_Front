@@ -122,3 +122,16 @@ button, input, select { font: inherit; color: inherit; }
 .page-header p { color: var(--text-2); margin-top: 8px; max-width: 640px; }
 .eyebrow { font: italic 450 15px var(--display); color: var(--brass); margin-bottom: 6px; }
 
+/* ---------- Cards ---------- */
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); }
+.card-pad { padding: var(--space-5); }
+.card-head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-3); padding: var(--space-5) var(--space-5) 0; }
+.card-head h2 { font-size: 18px; font-weight: 560; }
+.card-head p { font-size: 13px; color: var(--text-3); }
+.card-body { padding: var(--space-5); }
+.grid { display: grid; gap: var(--space-5); }
+.grid > * { min-width: 0; }
+.grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid-3 { grid-template-columns: 2fr 1fr; }
+.section { margin-top: var(--space-5); }
+
