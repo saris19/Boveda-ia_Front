@@ -256,3 +256,34 @@ a.stat:hover { border-color: var(--border-strong); background: var(--surface-hov
 .spinner { width: 16px; height: 16px; border-radius: 50%; border: 2px solid currentColor; border-right-color: transparent; animation: spin 0.7s linear infinite; }
 .refetching { opacity: 0.55; transition: opacity 0.2s; }
 
+/* ---------- Login ---------- */
+.login { min-height: 100vh; display: grid; grid-template-columns: 1.15fr 1fr; }
+.login-hero {
+  position: relative; padding: var(--space-8); display: flex; flex-direction: column; justify-content: space-between;
+  background: var(--side-bg); color: var(--side-text); overflow: hidden; isolation: isolate;
+  background-image: radial-gradient(90% 70% at 100% 100%, rgba(226, 194, 126, 0.1), transparent 65%);
+}
+.login-hero .brand { padding: 0; }
+.login-dial { position: absolute; right: -170px; bottom: -170px; width: 560px; height: 560px; color: var(--side-active); opacity: 0.13; z-index: -1; }
+.login-hero .eyebrow { color: var(--side-active); font-size: 17px; margin-bottom: 14px; }
+.login-hero h1 { font-size: clamp(2.6rem, 4.8vw, 4.3rem); font-weight: 480; line-height: 1.02; letter-spacing: -0.02em; margin-bottom: var(--space-5); color: #f4eedd; }
+.login-hero h1 em { font-style: italic; color: var(--side-active); }
+.login-hero .lead { font-size: 17.5px; color: var(--side-text-2); max-width: 500px; }
+.feature-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-5); margin-top: var(--space-7); max-width: 620px; }
+.feature-list div { border-top: 1px solid rgba(226, 194, 126, 0.35); padding-top: var(--space-3); }
+.feature-list b { display: block; font: 500 19px var(--display); margin-bottom: 4px; color: #f4eedd; }
+.feature-list span { font-size: 13px; color: var(--side-text-2); }
+.login-hero .footnote { font: italic 14px var(--display); color: var(--side-text-2); }
+.login-panel { display: flex; align-items: center; justify-content: center; padding: var(--space-7) var(--space-5); background: var(--page); }
+.login-card {
+  width: 100%; max-width: 400px; display: flex; flex-direction: column; gap: var(--space-4);
+  position: relative; padding: var(--space-6); background: var(--surface); border: 1px solid var(--border);
+  border-radius: 28px; box-shadow: var(--shadow-pop);
+}
+.login-card h2 { font-size: 30px; letter-spacing: -0.01em; }
+.status-line { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--text-3); }
+.status-line .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--text-3); }
+.status-line .dot.ok { background: var(--good); }
+.status-line .dot.waking { background: var(--warning); animation: pulse 1.2s infinite; }
+.status-line .dot.down { background: var(--critical); }
+
