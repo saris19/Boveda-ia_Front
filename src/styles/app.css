@@ -153,3 +153,25 @@ button, input, select { font: inherit; color: inherit; }
 .stat.hero .stat-value { font-size: 52px; }
 a.stat:hover { border-color: var(--border-strong); background: var(--surface-hover); }
 
+/* ---------- Badges ---------- */
+/* Sensitivity levels styled as archive stamps */
+.badge {
+  display: inline-flex; align-items: center; gap: 6px; height: 24px; padding: 0 11px; border-radius: 999px;
+  font-size: 13px; font-weight: 650; font-variant-caps: all-small-caps; letter-spacing: 0.07em;
+  background: var(--surface-2); color: var(--text-2); white-space: nowrap;
+  border: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+}
+.badge .dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.badge-publico { color: var(--good-text); background: color-mix(in srgb, var(--good) 12%, transparent); }
+.badge-interno { color: var(--info); background: color-mix(in srgb, var(--info) 12%, transparent); }
+.badge-confidencial { color: var(--warning-text); background: color-mix(in srgb, var(--warning) 18%, transparent); }
+.badge-restringido { color: var(--critical-text); background: color-mix(in srgb, var(--critical) 13%, transparent); }
+.badge-publico .dot { background: var(--good); }
+.badge-interno .dot { background: var(--info); }
+.badge-confidencial .dot { background: var(--warning); }
+.badge-restringido .dot { background: var(--critical); }
+.badge-outline { background: none; border: 1px solid var(--border-strong); }
+.chip { display: inline-flex; align-items: center; height: 24px; padding: 0 8px; border-radius: 999px; background: var(--surface-2); font: 12px var(--mono); color: var(--text-2); }
+.chip-accent { background: var(--accent-soft); color: var(--accent); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+
